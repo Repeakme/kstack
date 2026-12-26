@@ -11,6 +11,7 @@ Skills for building what you want to build! Made for AI agents, and for people w
 | [jargon-translator](skills/jargon-translator/SKILL.md) | "It keeps sliding after I let go" | The proper term, plus a prompt or report that uses it |
 | [project-creator](skills/project-creator/SKILL.md) | One goal | A finished, tested result, with ideas you didn't think to ask for |
 | [verify-anything](skills/verify-anything/SKILL.md) | Something you made | What works, what's broken, and what couldn't be checked |
+| [art-director](skills/art-director/SKILL.md) | Something that should look great | Models, sites, screens or animations designed from real references |
 
 They work well together: translate the idea, build it, then check it.
 
@@ -75,6 +76,31 @@ It covers apps, code, plans, research, numbers, documents, designs, skills and h
 > **It finds:** the demo and the text-message registration are set for the same week, but approval can take weeks.
 
 In one self-test it found mistakes planted in a plan, a table, a script, a guide and an email. The tester planted them itself, so that is weak evidence. For medical, legal, money or safety work, have a qualified person check it too.
+
+### art-director
+
+Makes visual work from real references instead of memory. For game models, websites, app screens, animations and graphics.
+
+It opens real photos and strong work in the same field, notes what it would have got wrong, decides on a look, then builds from big shapes to small detail while comparing against the references. It takes principles, never someone's design or character.
+
+**Does it beat a plain prompt?** Usually, but not by a landslide. One AI judge per row scored out of 50 without knowing which was which. Same request each time.
+
+| Request | With | Without | Judge chose |
+|---|---|---|---|
+| Three models for a cozy fishing village game | 40 | 33 | The skill, clear gap |
+| Homepage for a late night ramen shop | 43 | 38 | The skill, clear gap |
+| 10 second loop of a lighthouse keeper's dog | 43 | 32 | The skill, clear gap |
+| Habit app for people who hate habit apps | 42 | 39 | The skill, tiny gap |
+| Swamp boss monster | 35 | 36 | Plain, narrowly |
+
+![Eight 3D renders. Top row, plain prompt: bait shop, boat, pelican, swamp boss. Bottom row, the same four with the skill.](examples/art-director-3d-comparison.jpg)
+
+Read these as a good sign, not proof:
+
+- Each row is one run and one AI judge.
+- The boss had the more original idea but weak legs and wings. The skill was changed after these tests to fix that, and the changes have not been tested.
+- The outside critic step was not part of these tests.
+- It uses roughly 3 times as much as a plain prompt, and takes longer.
 
 ## Install
 
