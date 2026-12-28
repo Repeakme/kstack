@@ -1,17 +1,22 @@
-# Say It, Build It
+# K-Stack
 
-**Describe it in your own words. Get real work back.**
+**Say it, build it.** Describe it in your own words. Get real work back.
 
 Skills for building what you want to build! Made for AI agents, and for people who know what they want but not the technical words for it. A skill is a folder with a set of instructions your agent reads when a job calls for it.
 
-## The skills
+There are two sets:
+
+- **[Say It, Build It](#say-it-build-it)** takes an idea in plain words to a finished, checked result.
+- **[Habits](#habits)** keep the work going well while you're in the middle of it.
+
+## Say It, Build It
 
 | Skill | You bring | You get |
 |---|---|---|
-| [jargon-translator](skills/jargon-translator/SKILL.md) | "It keeps sliding after I let go" | The proper term, plus a prompt or report that uses it |
-| [project-creator](skills/project-creator/SKILL.md) | One goal | A finished, tested result, with ideas you didn't think to ask for |
-| [verify-anything](skills/verify-anything/SKILL.md) | Something you made | What works, what's broken, and what couldn't be checked |
-| [art-director](skills/art-director/SKILL.md) | Something that should look great | Models, sites, screens or animations designed from real references |
+| [jargon-translator](say-it-build-it/jargon-translator/skills/jargon-translator/SKILL.md) | "It keeps sliding after I let go" | The proper term, plus a prompt or report that uses it |
+| [project-creator](say-it-build-it/project-creator/skills/project-creator/SKILL.md) | One goal | A finished, tested result, with ideas you didn't think to ask for |
+| [art-director](say-it-build-it/art-director/skills/art-director/SKILL.md) | Something that should look great | Models, sites, screens or animations designed from real references |
+| [verify-anything](say-it-build-it/verify-anything/skills/verify-anything/SKILL.md) | Something you made | What works, what's broken, and what couldn't be checked |
 
 They work well together: translate the idea, build it, then check it.
 
@@ -24,6 +29,8 @@ Turns plain descriptions into precise terms for games, software and medical word
 > **It finds:** low deceleration (the slide) and *coyote time* (the late jump), then writes a prompt a coding agent can act on.
 
 It asks when two terms could fit, and marks missing details as `[not specified]` instead of guessing.
+
+It also sorts long, thinking-out-loud notes into orders, maybes, questions and praise, and turns feelings like "make it cooler" into causes someone can fix.
 
 **Medical wording:** it rewords what was reported. It does not diagnose, and a qualified clinician must review the result. Don't put patient names or other identifying details into an AI tool unless your workplace has approved it.
 
@@ -55,7 +62,7 @@ The losses are why it now builds first and critiques after. Read these as a good
 
 - Each row is one run, judged by AI.
 - In the last row, the judges saw the kit just before one small final change.
-- The newest parts (dreams, first look, team board) have not been tested yet.
+- The newest parts (dreams, first look, team board, trying quick versions side by side, rechecking critics) have not been tested yet.
 - On bigger jobs it uses roughly 3 to 4 times as much as a plain prompt, and takes longer.
 
 **Examples from the first version.** Both came from the same request: *"make me an app that helps me wind down at night. i always end up scrolling til 1am. i want it to feel like someone's turning the lights off for me, not another habit tracker that guilts me"*
@@ -99,17 +106,39 @@ Read these as a good sign, not proof:
 
 - Each row is one run and one AI judge.
 - The boss had the more original idea but weak legs and wings. The skill was changed after these tests to fix that, and the changes have not been tested.
-- The outside critic step was not part of these tests.
+- The outside critic step was not part of these tests, and neither were the newer rules on comparing versions and blind judging.
 - It uses roughly 3 times as much as a plain prompt, and takes longer.
+
+## Habits
+
+| Skill | Say something like | What it does |
+|---|---|---|
+| [playtest-notes](habits/skills/playtest-notes/SKILL.md) | "I fell through the map, and the sound is off" | Numbers every note, makes bugs happen before fixing them, gives ideas an honest yes, later or no |
+| [swarm-it](habits/skills/swarm-it/SKILL.md) | "Swarm it" | Runs a few agents at once, checks their work and brings back one answer |
+| [keep-going](habits/skills/keep-going/SKILL.md) | "Going to bed, finish this" | Works safely on its own and leaves something you can open, even if usage runs out |
+| [catch-me-up](habits/skills/catch-me-up/SKILL.md) | "What's the holdup?" | A short, plain answer about where things stand |
+| [never-again](habits/skills/never-again/SKILL.md) | "I already told you" | Makes a repeated mistake impossible where it can, instead of only writing it down |
+
+These are new. In one check on 18 short messages, their descriptions mostly led to a sensible pick. playtest-notes had one partial trial run and was corrected afterwards. The others have not been tried on a real job yet.
 
 ## Install
 
-**Claude app:** download this repo, zip the folder of the skill you want (for example `skills/project-creator`), and upload it where you manage your skills.
+**Claude Code:**
 
-**Claude Code, Cursor, Codex and others:**
+```
+/plugin marketplace add Repeakme/kstack
+/plugin install say-it-build-it@kstack
+/plugin install kstack@kstack
+```
+
+Install either set or both.
+
+**Claude app:** download this repo, zip the folder of the skill you want (for example `say-it-build-it/project-creator/skills/project-creator`), and upload it where you manage your skills.
+
+**Cursor, Codex and others:**
 
 ```bash
-npx skills add Repeakme/say-it-build-it
+npx skills add Repeakme/kstack
 ```
 
 Then ask in your own words, or name the skill: "project creator: build me a study app".
@@ -118,11 +147,11 @@ Then ask in your own words, or name the skill: "project creator: build me a stud
 
 Know a plain phrase that should map to a proper term? Open an issue with the phrase, the term, and anything it is often confused with. Please leave out real patient or customer details.
 
-New skills go in `skills/<name>/SKILL.md`, with a name and a one-line description of when to use them at the top.
+Skills that turn an idea into a result go in `say-it-build-it/<name>/skills/<name>/SKILL.md`. Ways of working go in `habits/skills/<name>/SKILL.md`. Put a name and a one-line description of when to use it at the top, and add it to `.claude-plugin/marketplace.json` if it belongs to Say It, Build It.
 
 ## Credits
 
-The first project-creator was informed by ideas in [pstack](https://github.com/backnotprop/pstack) by Lauren Tan, [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, [Addy Osmani's agent skills](https://github.com/addyosmani/agent-skills) and [Opus 5.6 guide](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/), and Anthropic's posts on [multi-agent research](https://www.anthropic.com/engineering/multi-agent-research-system) and [long-running app building](https://www.anthropic.com/engineering/harness-design-long-running-apps). The current version also draws on Anthropic's guidance on [when to use multi-agent systems](https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them) and [writing skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices), and a [study of when subagents help](https://arxiv.org/pdf/2609.19759). This is an independent project, not affiliated with any of them.
+The habits, and later additions to the other skills, borrow ideas from [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan ([MIT](habits/LICENSE-pstack)), written in our own words. The first project-creator was also informed by pstack, [Superpowers](https://github.com/obra/superpowers) by Jesse Vincent, [Addy Osmani's agent skills](https://github.com/addyosmani/agent-skills) and [Opus 5.6 guide](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/), and Anthropic's posts on [multi-agent research](https://www.anthropic.com/engineering/multi-agent-research-system) and [long-running app building](https://www.anthropic.com/engineering/harness-design-long-running-apps). The current version also draws on Anthropic's guidance on [when to use multi-agent systems](https://claude.com/resources/articles/building-multi-agent-systems-when-and-how-to-use-them) and [writing skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices), and a [study of when subagents help](https://arxiv.org/pdf/2609.19759). This is an independent project, not affiliated with any of them.
 
 ## License
 

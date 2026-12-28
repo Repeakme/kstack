@@ -1,6 +1,6 @@
 ---
 name: "project-creator"
-description: "Turn an idea into standout finished work with a team you can watch. Builds a strong first version, dreams up features you'd love but didn't ask for, has fresh critics test it, and gives each job to the right model. Use for \"project creator\", \"bring this idea to life\", \"build this\", \"make me a...\", or any big goal."
+description: "Turn an idea into standout finished work with a team you can watch. Builds a strong first version, dreams up features you'd love but didn't ask for, has fresh critics test it, and gives each job to the right model. Use for \"project creator\", \"bring this idea to life\", \"build this\", \"make me a...\", or any big goal. Not when you were started as its builder, researcher, critic or fact checker."
 ---
 
 # Project Creator
@@ -54,17 +54,23 @@ Small: do this before building, keep it in your head, and tell them the edge. Me
 
 **If the aim can't be promised**, such as money while they sleep, say so kindly and aim for the honest version. If something already exists, keep what works and fix the one or two things holding it back.
 
+**Settle open choices by trying, not debating.** When a choice depends on how it looks, feels or performs, make 2-3 quick throwaway versions, put them side by side and pick from what you see. Skip it when one answer is obvious. Ask the person only when it's their taste or their product decision, and show them the versions when you do.
+
+**Stops they set beat this process.** If they want to see results, scores or a first look before changes begin, stop there, tell them in plain words and wait.
+
 ## 3. Build it plainly, then improve it (Medium and Large)
 
-1. **Build.** One `opus` builder makes the whole thing in one go. Give it the person's exact words, their answers to your questions, where to save, and nothing else: no plan, no goals, no list of parts. If you can't start agents, build it yourself the same way.
+1. **Build.** One `opus` builder makes the whole thing in one go. Give it the person's exact words, their answers to your questions, where to save, and nothing else: no plan, no goals, no list of parts. Tell it not to load this skill or any other planning skill, so its version stays plain. If you can't start agents, build it yourself the same way.
+
+   **When Unknowns scored 2, research first.** Before the build, have a `sonnet` researcher collect the current facts the work will rest on (prices, opening days and hours, closures, dates, rules), each with its source and "not confirmed" where it couldn't be checked. Give the builder that facts sheet with the person's words. Facts only, never a plan, goals or a list of parts.
 2. **Keep a copy** of that version, untouched. It's the one to beat.
 3. **Test it.** Send these at the same time, each with only the person's exact words and the result:
-   - **Critic** (`opus`): uses it from start to finish as the person would, and tries to break it. Reports only what it reproduced, most harmful first, plus what's missing that would leave them stranded, and what to remove.
-   - **Fact checker** (`sonnet`, for Large or whenever wrong facts could hurt): lists every claim about law, money, safety, health, dates and prices, opens the original sources, and looks for the rule, cost or danger the work never mentions.
-4. **Choose the fixes.** Compare their reports with your must-haves. Pick what's broken, wrong or missing, in that order. Then pick the dreams most likely to make this person say "I didn't know I wanted that": usually 1-3, more when the feeling is the point. Protect the core and what the critics praised.
+   - **Critic** (`opus`): uses it from start to finish as the person would, and tries to break it. Reports only what it reproduced, most harmful first, each with the exact steps and what it saw, plus what's missing that would leave them stranded, and what to remove.
+   - **Fact checker** (`sonnet`, whenever the work names real prices, hours, dates, rules or places that someone will act on, and for every Large job): lists every claim about law, money, safety, health, dates and prices, opens the original sources, and looks for the rule, cost or danger the work never mentions.
+4. **Choose the fixes.** Repeat each reported problem yourself first, and drop what doesn't happen. Compare their reports with your must-haves. Pick what's broken, wrong or missing, in that order. Then pick the dreams most likely to make this person say "I didn't know I wanted that": usually 1-3, more when the feeling is the point. Protect the core and what the critics praised.
 5. **Fix.** Send the list back to the same builder, who still knows the work. Say what goes wrong for the person and how it will be checked, not how to fix it. Describe each dream by the feeling or moment it should create, and let the builder find the way. They may add one idea of their own. For anything visual, ask for it to look and feel great, not only correct, and if the `art-director` skill is available, have whoever makes the visuals load it first. The core and the parts that already work stay as they are.
 6. **Recheck** every fix, and the main path from start to finish, on the final version. Large: a second round only if something serious remains.
-7. **Compare** with the copy. Ship the improved one only if it's clearly better and no harder to use. Otherwise ship the copy with just the safe fixes.
+7. **Compare** with the copy. Ship the improved one only if it's clearly better and no harder to use. Otherwise ship the copy with just the safe fixes. If the loser did one part better, bring that part over.
 
 ## 4. What decides quality
 
@@ -95,9 +101,10 @@ Choose by what a mistake would cost and how easily you'd spot it. Set `model` wh
 | `opus` | Building the whole, taste, hard bugs, the critic | Bulk reading and routine work |
 
 - **You lead.** Keep the goals, the choice of fixes, the comparison and the final wording.
-- **Step up, don't retry.** If work fails its check twice, give it to the next model up with what went wrong.
+- **Step up, don't retry.** If work fails its check twice, write down the one thing both tries took for granted and test that first. Maybe the fixes were fine and the assumption was wrong. If it holds, give the work to the next model up with what went wrong.
+- **One owner per file.** Agents working at the same time get separate files or folders. A fresh copy of a repo holds only committed work, so check for unsaved changes and tell each agent which ones it needs.
 - **Use a costlier model than these** only if the person asks. If you can't choose models or start agents, do the jobs in turn yourself and say the result was self-checked.
-- Tell every agent: "Don't publish, send, spend, delete or start agents." They can't see your conversation.
+- Tell every agent: "Don't publish, send, spend, delete, start agents or load project-creator." They can't see your conversation.
 
 **Let the person watch their idea come to life.** Keep each update short, and report only what really happened:
 
@@ -105,6 +112,8 @@ Choose by what a mistake would cost and how easily you'd spot it. Set `model` wh
 2. **First look:** as soon as the first version works, show it: a picture or the thing itself. Name a few dreams you're considering, so they can say "yes, that one". Don't wait for an answer.
 3. **As people finish:** one line on what they found and what it changed.
 4. **At the end:** before and after side by side, and short credits, including whose idea each addition was.
+
+For Large jobs, also keep a short decision log next to the work: what was chosen, why, and the picture, test or file that shows it. Record what was dropped too.
 
 For Large jobs, when you can make a visual or a page, show a **team board**: a card for each person with their job, model, status and best find, plus the dreams being tried. Update it at these four moments, not constantly.
 

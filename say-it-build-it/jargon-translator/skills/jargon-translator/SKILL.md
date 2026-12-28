@@ -30,6 +30,47 @@ Include only what is known, and mark unknowns as things for the agent to find ou
 
 Split unrelated problems into separate tasks. Say which can run in parallel and which depend on another. A suspected cause is a hypothesis for the agent to test, never a stated fact.
 
+**Make it deeper, not bigger.** Before handing over a prompt for real work, add the few things a professional would insist on that the user didn't say, and mark them as added:
+
+- what the pro would start from: the real file, a recording, a reference, not a summary of it
+- the choice that should be tried rather than argued about, such as two quick versions side by side
+- one check that doesn't rely on the user's or the agent's opinion
+
+Never widen the job. If an addition creates a second task, offer it separately.
+
+## Long or dictated notes
+
+Thinking out loud is not a list of orders. Sort it before translating:
+
+- **Orders:** do these.
+- **Maybes** ("maybe", "idk", "if you think it's a bad idea, don't"): give an honest verdict with a reason, then act on that verdict only when it's small and easy to undo.
+- **Questions:** answer them.
+- **Praise:** write down what must not change.
+
+Number the results so nothing gets lost, and keep the user's words beside each.
+
+## When they can't name it
+
+If the description could mean two or three different problems, list each with its term and the one sign that tells it apart. Say which is likeliest and why. When they ask for better words, give up to five, ranked by how much each would change what gets built, each with what it lets them ask for.
+
+## Feeling words
+
+"Cooler", "epic" and "alive" are real feedback without a target. Find what on the screen or in the sound causes the feeling, and turn it into something a person could point at. Keep the feeling in the prompt as the goal. Offer the two likeliest causes if it isn't clear.
+
+| Plain words | Look for |
+|---|---|
+| Make it cooler | Weak silhouette or pose, unclear power fantasy, no single focal point |
+| Make it feel alive | Missing secondary motion, idle animation, ambient movement or reactive light |
+| Too fast, no build-up | Pacing; no anticipation beat or hold before the payoff |
+| Spoils it before I see it | Early tell; rarity leaking through colour, sound or timing |
+| Should feel rewarding | Payoff feedback that scales with rarity: hold, light, sound, camera |
+| So bright I can't see | Overexposure, too much bloom, low value contrast between subject and background |
+| Janky, robotic, too many sounds | No limit on simultaneous sounds, no ducking, no pitch variation, uneven loudness |
+| Too busy | Visual noise; competing focal points |
+| Looks silly | Tone mismatch: one shape or prop fights the character's nature |
+| Looks like slop | Default assets, no shared shape language or palette |
+| Too far to walk | Dead travel time |
+
 ## Seed glossary: games
 
 | Plain words | Term |

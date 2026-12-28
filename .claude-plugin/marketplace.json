@@ -1,0 +1,24 @@
+{
+  "name": "kstack",
+  "owner": { "name": "Repeakme" },
+  "metadata": { "description": "Skills for building what you want to build, in your own words." },
+  "plugins": [
+    {
+      "name": "say-it-build-it",
+      "source": "./say-it-build-it",
+      "strict": false,
+      "description": "Describe it in your own words, get real work back: translate the idea, build it, make it look great, check it.",
+      "skills": [
+        "./jargon-translator/skills/jargon-translator",
+        "./project-creator/skills/project-creator",
+        "./art-director/skills/art-director",
+        "./verify-anything/skills/verify-anything"
+      ]
+    },
+    {
+      "name": "kstack",
+      "source": "./habits",
+      "description": "Working habits: playtest notes to fixes, swarming, long runs that survive usage limits, plain catch-ups, and mistakes that stay fixed."
+    }
+  ]
+}

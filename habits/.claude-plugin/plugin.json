@@ -1,0 +1,5 @@
+{
+  "name": "kstack",
+  "version": "0.1.1",
+  "description": "Working habits as skills: playtest notes to fixes, swarming, long runs that survive usage limits, plain catch-ups, and mistakes that stay fixed. Ideas borrowed from pstack by Lauren Tan (MIT)."
+}

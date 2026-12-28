@@ -57,6 +57,8 @@ Write a one-page `STYLE.md` before building:
 
 **Then check the fit.** Someone reading only the request should see your idea and say "yes, that". A fresh idea that fits worse loses to a familiar one done well. When they pull apart, keep the familiar subject and make its treatment fresh.
 
+**Don't marry the first look.** When the pose, layout or mood is still open, make 2-3 clearly different versions in plain grey, at the same size and from the same camera. Show them side by side and let the person pick when it's a matter of taste. Then bring over the best part of the ones that lost. Skip this when the look is already approved: approved parts are locked.
+
 ## 5. Pick the tools
 
 Use the best thing actually available here, and check what works before planning around it. If you're unsure what people use now, search for recent advice from working artists and AI users.
@@ -79,6 +81,12 @@ Suggest a paid or outside tool only when it would clearly beat this, say why, an
 
 After each pass, render or screenshot it and put it **side by side with the references in one image**. List the 5 biggest differences that hurt it, with numbers, and fix those.
 
+**Keep it or go back.** Save every version, and compare the new one with the best so far at the same size, camera and light. If it isn't clearly better, return to the best one and try a *different* change. Never stack a new fix on a version that lost. Say which parts may change; everything else must look the same.
+
+**Two fixes failed on the same complaint?** Stop fixing. Write down what both took for granted ("it has to be chibi", "the face is the problem") and test that. If a fix can't be seen at thumbnail size, the cause is probably bigger: pose, light, background or proportions.
+
+**Look at it where it will live.** A nice render isn't proof. Check it in the game, page or feed, at real size, with the effects and interface on top. Not checked there? Say so.
+
 By kind:
 
 - **3D and game models:** real-world scale, origin at the base, bevels that catch light, no floating or clashing parts, sensible triangle count, one shared palette across a set. Check front, side, back and three-quarter views. Creatures need curved, connected forms, not stacked balls, and a strong pose with weight. Finish the whole body: a great head on weak legs, hands or tail reads as unfinished. Give animated ones a rig and the moves the game needs. Present on a simple ground with warm key and cool fill light
@@ -88,7 +96,11 @@ By kind:
 
 ## 7. Get fresh eyes
 
+If the project has its own judging rules or pass mark, follow those instead of this section.
+
 The builder is a poor judge of its own work. Send a critic who hasn't seen the process: the person's exact words, the references and the renders. Ask for at most 5 problems, worst first, each with where it is and a fix in numbers, plus what must not change. Fix, compare with the last version, keep the winner. Up to 3 rounds, and stop when changes stop being visible.
+
+**If scores are wanted:** use judges who had no part in making it, and new ones each round. Show the new version beside the last one without saying which is which, and don't tell them the pass mark. Report every score, including the low one, with what keeps it from being higher. Never ask again just to get a better number.
 
 If you can't start agents, look at your renders small, mirrored and in grey, and answer the same questions.
 
