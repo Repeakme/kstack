@@ -101,7 +101,7 @@ It asks first, then reads the messages you typed in one project's past Claude Co
 
 **Your file is private.** It's saved in `~/.claude/taste/`, outside your project and Git. The script that gathers your messages uses no network and hides emails, phone numbers and most keys and passwords. Claude does read those messages, the same as anything you type to it.
 
-**Does it work?** An early taste file for one person was tested on 24 choices they made later. With the file, the guesses were right 63% of the time, against 49% without it. That is one person, one project and an early draft made before this skill was finished. The finished skill has not been tested on another real person. The check-in had one trial run on made-up messages, and was corrected afterwards.
+**Does it work?** Not proven yet. We tested it on 24 choices one person made later. With no file, guesses were right about half the time (49 to 53%). Files made by this skill scored about the same (50 to 54%), so any gain is too small to tell from luck. A file written separately, without this skill, did better (63 to 66%), so a good taste file can help, but this skill doesn't make one that good yet. That is one person and one project, and the skill has not been tested on another real person. The check-in had one trial run on made-up messages, and was corrected afterwards.
 
 ### level-up
 
@@ -151,7 +151,7 @@ Read these as a good sign, not proof:
 | [catch-me-up](habits/skills/catch-me-up/SKILL.md) | "What's the holdup?" | A short, plain answer about where things stand |
 | [never-again](habits/skills/never-again/SKILL.md) | "I already told you" | Makes a repeated mistake impossible where it can, instead of only writing it down |
 
-These are new. In one check on 18 short messages, their descriptions mostly led to a sensible pick. playtest-notes had one partial trial run and was corrected afterwards. worth-it was tried on two ideas for a real game, and plain Claude gave equally good answers both times, so it has not proven itself yet. The others have not been tried on a real job yet.
+These are new. In one check on 18 short messages, their descriptions mostly led to a sensible pick. playtest-notes had one partial trial run and was corrected afterwards. worth-it is partway through a blind test against plain Claude on 10 ideas, where it only wins if both AI judges pick it. So far it has won 5 and lost 3, with 2 still to run. The goal is 7 wins, so it has not proven itself yet. It lost when it built too much, or handed over something that wasn't ready. The others have not been tried on a real job yet.
 
 ## Install
 
