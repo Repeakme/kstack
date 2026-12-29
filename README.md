@@ -17,8 +17,12 @@ There are two sets:
 | [project-creator](say-it-build-it/project-creator/skills/project-creator/SKILL.md) | One goal | A finished, tested result, with ideas you didn't think to ask for |
 | [art-director](say-it-build-it/art-director/skills/art-director/SKILL.md) | Something that should look great | Models, sites, screens or animations designed from real references |
 | [verify-anything](say-it-build-it/verify-anything/skills/verify-anything/SKILL.md) | Something you made | What works, what's broken, and what couldn't be checked |
+| [taste](say-it-build-it/taste/skills/taste/SKILL.md) | "Learn my taste" | A private file of what you like, so you don't have to explain it every time |
+| [level-up](say-it-build-it/level-up/skills/level-up/SKILL.md) | "Level up on sound design" | A tested playbook on one subject, with a short card every later project can use |
 
-They work well together: translate the idea, build it, then check it.
+**They work as a crew.** Project creator is the director. It works out what you're making, then calls on only the skills that job needs, from both sets. A website doesn't pull in sound design. It reads short cards first and opens a full playbook only when it's stuck, so it doesn't research everything on every job.
+
+You can also use any skill by itself.
 
 ### jargon-translator
 
@@ -62,7 +66,8 @@ The losses are why it now builds first and critiques after. Read these as a good
 
 - Each row is one run, judged by AI.
 - In the last row, the judges saw the kit just before one small final change.
-- The newest parts (dreams, first look, team board, trying quick versions side by side, rechecking critics) have not been tested yet.
+- The scoreboard for longer projects had one trial run, on a real game, and was reworded afterwards.
+- The newest parts (dreams, first look, team board, trying quick versions side by side, rechecking critics, and calling on the other skills) have not been tested against a plain prompt yet.
 - On bigger jobs it uses roughly 3 to 4 times as much as a plain prompt, and takes longer.
 
 **Examples from the first version.** Both came from the same request: *"make me an app that helps me wind down at night. i always end up scrolling til 1am. i want it to feel like someone's turning the lights off for me, not another habit tracker that guilts me"*
@@ -83,6 +88,32 @@ It covers apps, code, plans, research, numbers, documents, designs, skills and h
 > **It finds:** the demo and the text-message registration are set for the same week, but approval can take weeks.
 
 In one self-test it found mistakes planted in a plan, a table, a script, a guide and an email. The tester planted them itself, so that is weak evidence. For medical, legal, money or safety work, have a qualified person check it too.
+
+### taste
+
+Learns what you like from what you've already said and chosen, so you don't have to explain it every time.
+
+It asks first, then reads the messages you typed in one project's past Claude Code chats. It looks for reactions, such as what you turned down and what you praised, and drafts a short card of rules. Nothing is saved until you say it sounds like you. It learns from whoever runs it: nobody else's taste comes with it.
+
+> **You:** Which parts of my taste file need my updated thoughts?
+>
+> **It asks:** a few short questions, each with its best guess, and changes the file only after you answer.
+
+**Your file is private.** It's saved in `~/.claude/taste/`, outside your project and Git. The script that gathers your messages uses no network and hides emails, phone numbers and most keys and passwords. Claude does read those messages, the same as anything you type to it.
+
+**Does it work?** An early taste file for one person was tested on 24 choices they made later. With the file, the guesses were right 63% of the time, against 49% without it. That is one person, one project and an early draft made before this skill was finished. The finished skill has not been tested on another real person. The check-in had one trial run on made-up messages, and was corrected afterwards.
+
+### level-up
+
+Studies one subject properly, once, so later projects don't start from zero.
+
+It looks at the best real work, the fundamentals, what the makers say and what failed. It keeps only sources that show results, and saves a playbook with a card of at most 10 rules on top. Then it does a small job with and without the card. If the card doesn't help, it doesn't go on the shelf.
+
+> **You:** Level up on menu sounds, then teach the sound team.
+>
+> **It makes:** a playbook in `~/.claude/playbooks/`, and gives the team only the card they need.
+
+It's new and has not been tried on a real subject yet. It uses a lot, so it runs before a project, never in the middle of one. No playbooks come with it.
 
 ### art-director
 
@@ -114,12 +145,13 @@ Read these as a good sign, not proof:
 | Skill | Say something like | What it does |
 |---|---|---|
 | [playtest-notes](habits/skills/playtest-notes/SKILL.md) | "I fell through the map, and the sound is off" | Numbers every note, makes bugs happen before fixing them, gives ideas an honest yes, later or no |
+| [worth-it](habits/skills/worth-it/SKILL.md) | "What if we added pets, is that worth it?" | Checks what you already have and decided, runs the smallest test, then says yes or no and why |
 | [swarm-it](habits/skills/swarm-it/SKILL.md) | "Swarm it" | Runs a few agents at once, checks their work and brings back one answer |
 | [keep-going](habits/skills/keep-going/SKILL.md) | "Going to bed, finish this" | Works safely on its own and leaves something you can open, even if usage runs out |
 | [catch-me-up](habits/skills/catch-me-up/SKILL.md) | "What's the holdup?" | A short, plain answer about where things stand |
 | [never-again](habits/skills/never-again/SKILL.md) | "I already told you" | Makes a repeated mistake impossible where it can, instead of only writing it down |
 
-These are new. In one check on 18 short messages, their descriptions mostly led to a sensible pick. playtest-notes had one partial trial run and was corrected afterwards. The others have not been tried on a real job yet.
+These are new. In one check on 18 short messages, their descriptions mostly led to a sensible pick. playtest-notes had one partial trial run and was corrected afterwards. worth-it was tried on two ideas for a real game, and plain Claude gave equally good answers both times, so it has not proven itself yet. The others have not been tried on a real job yet.
 
 ## Install
 

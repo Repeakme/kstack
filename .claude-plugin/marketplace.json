@@ -12,13 +12,15 @@
         "./jargon-translator/skills/jargon-translator",
         "./project-creator/skills/project-creator",
         "./art-director/skills/art-director",
-        "./verify-anything/skills/verify-anything"
+        "./verify-anything/skills/verify-anything",
+        "./taste/skills/taste",
+        "./level-up/skills/level-up"
       ]
     },
     {
       "name": "kstack",
       "source": "./habits",
-      "description": "Working habits: playtest notes to fixes, swarming, long runs that survive usage limits, plain catch-ups, and mistakes that stay fixed."
+      "description": "Working habits: playtest notes to fixes, judging ideas before building, swarming, long runs that survive usage limits, plain catch-ups, and mistakes that stay fixed."
     }
   ]
 }

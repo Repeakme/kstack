@@ -35,6 +35,27 @@ Then adjust:
 
 Tell them the size and why in one line. If the job turns out bigger or smaller, say so and change size.
 
+**Then call on the crew.** You're the director: work out what is being made, then bring in only the skills this job needs. A website doesn't need sound or combat.
+
+| When | Skill |
+|---|---|
+| They describe a look, feeling or problem without the word for it | `jargon-translator`, to put the proper term beside their words in your goals and fix list. Never replace their words. |
+| What they like would settle a choice | `taste` (section 2) |
+| A part has a playbook on the shelves | its card, made earlier by `level-up` (section 2) |
+| You're torn about one big, costly feature | `worth-it`, before building it |
+| Anything people will look at | `art-director`, loaded by whoever makes the visuals in the fix round, or by you on a Small job. The first builder stays plain. |
+| Many similar pieces, after the first one is right | `swarm-it` |
+| Before calling it done | the project's own `verify`, or `verify-anything` |
+| They come back with notes from trying it | `playtest-notes` |
+| They leave you working, or usage runs low | `keep-going` |
+| They ask where things stand | `catch-me-up` |
+| The same mistake happens twice, or a Large job ends | `never-again` |
+
+- **Each one has to earn its place.** Small jobs usually need none or one. Name the ones you're using when you tell them the size.
+- **Load a skill when its moment comes**, not all at the start. When an agent should use one, name it in that agent's instructions.
+- **You still decide.** The crew advises. This skill's sizes, order and stops stay in charge, so a called skill doesn't start its own team or its own rounds on top. The one exception is `swarm-it`, for many similar pieces: up to 4 agents, once.
+- **Not installed?** Do that step yourself in a simple way and carry on.
+
 ## 2. Set the goals
 
 Reread their exact words. Work out what they're really after, what goes wrong for them today, and what they're pushing away. Then settle:
@@ -46,9 +67,30 @@ Reread their exact words. Work out what they're really after, what goes wrong fo
 - **The edge**: what makes this better than what most people would make. It must serve what they're really after and add no work before the first useful result. If the job is small and exact, doing it right is the edge.
 - **Dreams**: at least 8 features or touches they might love, including a few wild ones and one borrowed from a completely different field. Don't judge while listing. Small: 3 is plenty.
 
+**Keep a scoreboard when the work lives on** (Medium and Large, Life scored 1 or 2, and it will keep being improved). The goals above are for this job. The scoreboard says whether the whole project is working:
+
+| Part | Number | Today | Target | How to measure it | Must not get worse |
+|---|---|---|---|---|---|
+
+- **One number for the whole project, plus one for each main part**, five parts at most. The last column stops cheating: a faster checkout is no win if more orders go wrong.
+- **Measure today before improving anything**, and note how much the number moves by itself between runs. A small script is fine if it stays with the project. If you can't measure it, write "not measured" and the cheapest way to start. Never fill in a guess.
+- **A target can be a range.** If a number is already in it, say "on target, leave it alone".
+- **For taste, a score is a floor, not a ladder.** Use fresh judges who didn't make it. Below the floor, keep working. Above it, stop chasing points and show the person.
+- **You suggest targets, the person sets them.** Mark yours "suggested" until they agree.
+
+Keep it where the project tracks progress now, or in `docs/SCOREBOARD.md`. Measure again after a change that should move a number, and say so when it didn't.
+
 When goals conflict, this order decides: safe and true, does the job, easy to start, feels right, extra features.
 
 Small: do this before building, keep it in your head, and tell them the edge. Medium and Large: do it while the plain version is being built, and use it to judge that version, not to steer it. In a repo, follow its `CLAUDE.md` and `docs/` first.
+
+**If they have a taste file** (`~/.claude/taste/<project folder name>.md`), read its card before settling the goals, the edge and the dreams, and again when choosing fixes. It guides look, feel and fun, never facts or the core, and their words today beat it. Keep at least one dream from outside it. Don't give it to the first builder, the critic or any judge, so they stay fresh. No file, and Taste scored 2? Offer the `taste` skill once, then carry on without waiting.
+
+**Read the cards for this kind of project.** Playbooks live in `~/.claude/playbooks/<shelf>/<subject>.md`. Look on `shared` and the one shelf that fits, such as `games` or `web`, and read only the **Card** at the top of the subjects this job uses, four at most. Use them for the goals and the fixes. Open a full playbook only when stuck.
+
+- **Never research a whole subject in the middle of a build.** If a part that matters has no card, carry on with what you know, and offer `level-up` for it once, at the end.
+- **When a card and their taste clash,** taste wins on look, feel and fun. Facts win on platform rules, safety, readability and things breaking.
+- **Keep cards from the first builder, the critic and judges**, like the taste file.
 
 **Ask** up to 3 short questions at once, each with your best guess, when only they know something that changes the work (whose phone, what field, what budget), or when two readings lead to very different work. Otherwise choose, and say which reading you took.
 
@@ -60,15 +102,15 @@ Small: do this before building, keep it in your head, and tell them the edge. Me
 
 ## 3. Build it plainly, then improve it (Medium and Large)
 
-1. **Build.** One `opus` builder makes the whole thing in one go. Give it the person's exact words, their answers to your questions, where to save, and nothing else: no plan, no goals, no list of parts. Tell it not to load this skill or any other planning skill, so its version stays plain. If you can't start agents, build it yourself the same way.
+1. **Build.** One `opus` builder makes the whole thing in one go. Give it the person's exact words, their answers to your questions, where to save, the safety line from section 5, and nothing else: no plan, no goals, no list of parts. Tell it not to load this skill or any other planning skill, so its version stays plain. If you can't start agents, build it yourself the same way.
 
    **When Unknowns scored 2, research first.** Before the build, have a `sonnet` researcher collect the current facts the work will rest on (prices, opening days and hours, closures, dates, rules), each with its source and "not confirmed" where it couldn't be checked. Give the builder that facts sheet with the person's words. Facts only, never a plan, goals or a list of parts.
 2. **Keep a copy** of that version, untouched. It's the one to beat.
-3. **Test it.** Send these at the same time, each with only the person's exact words and the result:
+3. **Test it.** Send these at the same time, each with only the person's exact words, the result and the safety line from section 5:
    - **Critic** (`opus`): uses it from start to finish as the person would, and tries to break it. Reports only what it reproduced, most harmful first, each with the exact steps and what it saw, plus what's missing that would leave them stranded, and what to remove.
    - **Fact checker** (`sonnet`, whenever the work names real prices, hours, dates, rules or places that someone will act on, and for every Large job): lists every claim about law, money, safety, health, dates and prices, opens the original sources, and looks for the rule, cost or danger the work never mentions.
 4. **Choose the fixes.** Repeat each reported problem yourself first, and drop what doesn't happen. Compare their reports with your must-haves. Pick what's broken, wrong or missing, in that order. Then pick the dreams most likely to make this person say "I didn't know I wanted that": usually 1-3, more when the feeling is the point. Protect the core and what the critics praised.
-5. **Fix.** Send the list back to the same builder, who still knows the work. Say what goes wrong for the person and how it will be checked, not how to fix it. Describe each dream by the feeling or moment it should create, and let the builder find the way. They may add one idea of their own. For anything visual, ask for it to look and feel great, not only correct, and if the `art-director` skill is available, have whoever makes the visuals load it first. The core and the parts that already work stay as they are.
+5. **Fix.** Send the list back to the same builder, who still knows the work. Say what goes wrong for the person and how it will be checked, not how to fix it. Describe each dream by the feeling or moment it should create, and let the builder find the way. They may add one idea of their own. For anything visual, ask for it to look and feel great, not only correct, and have whoever makes the visuals load `art-director` first. Give whoever fixes a part the card for that part and no others. The core and the parts that already work stay as they are.
 6. **Recheck** every fix, and the main path from start to finish, on the final version. Large: a second round only if something serious remains.
 7. **Compare** with the copy. Ship the improved one only if it's clearly better and no harder to use. Otherwise ship the copy with just the safe fixes. If the loser did one part better, bring that part over.
 
@@ -101,10 +143,10 @@ Choose by what a mistake would cost and how easily you'd spot it. Set `model` wh
 | `opus` | Building the whole, taste, hard bugs, the critic | Bulk reading and routine work |
 
 - **You lead.** Keep the goals, the choice of fixes, the comparison and the final wording.
-- **Step up, don't retry.** If work fails its check twice, write down the one thing both tries took for granted and test that first. Maybe the fixes were fine and the assumption was wrong. If it holds, give the work to the next model up with what went wrong.
+- **Step up, don't retry.** If work fails its check twice, write down the one thing both tries took for granted and test that first. Maybe the fixes were fine and the assumption was wrong. If it holds, give the work to the next model up with what went wrong. If it was already on `opus`, ship the last version that passed and say what's still broken.
 - **One owner per file.** Agents working at the same time get separate files or folders. A fresh copy of a repo holds only committed work, so check for unsaved changes and tell each agent which ones it needs.
 - **Use a costlier model than these** only if the person asks. If you can't choose models or start agents, do the jobs in turn yourself and say the result was self-checked.
-- Tell every agent: "Don't publish, send, spend, delete, start agents or load project-creator." They can't see your conversation.
+- **The safety line, for every agent, always:** "Don't publish, send, spend, delete, start agents or load project-creator. Test with made-up data, never real orders, messages or accounts." They can't see your conversation.
 
 **Let the person watch their idea come to life.** Keep each update short, and report only what really happened:
 
@@ -119,7 +161,7 @@ For Large jobs, when you can make a visual or a page, show a **team board**: a c
 
 ## 6. Make it prove itself
 
-Use the finished thing as the person would, start to finish, against every must-have and goal. Then try to break it:
+If the project has its own `verify` skill, run that first, or use `verify-anything` for what it doesn't cover. Use the finished thing as the person would, start to finish, against every must-have and goal. Then try to break it:
 
 - **App or tool:** first-time user, small phone, close it halfway, come back next week, change something after starting, same name twice, every undo and back button. It must never say something worked when it didn't
 - **Plan:** is each step already allowed, paid for and possible on its date? Do numbers agree everywhere?
@@ -132,4 +174,4 @@ Fix causes, not symptoms, and only what you can reproduce or what serves the goa
 
 ## 7. Hand over
 
-Give the thing first and how to open it. Then, briefly: how you read their idea, what you added that they didn't ask for and how to remove it, the 2-3 best dreams you didn't build, how it did on each goal, what's unproven or weak, and the one test only a real person can do. Never say a check passed unless it ran on the final version. Ask before publishing, sending, spending or deleting.
+Give the thing first and how to open it. Then, briefly: how you read their idea, what you added that they didn't ask for and how to remove it, the 2-3 best dreams you didn't build, how it did on each goal, what's unproven or weak, and the one test only a real person can do. Offer at most one next step from the crew, such as a `level-up` for the weakest part. Never say a check passed unless it ran on the final version. Ask before publishing, sending, spending or deleting.
