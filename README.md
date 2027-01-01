@@ -93,7 +93,7 @@ In one self-test it found mistakes planted in a plan, a table, a script, a guide
 
 Learns what you like from what you've already said and chosen, so you don't have to explain it every time.
 
-It asks first, then reads the messages you typed in one project's past Claude Code chats. It looks for reactions, such as what you turned down and what you praised, and drafts a short card of rules. Nothing is saved until you say it sounds like you. It learns from whoever runs it: nobody else's taste comes with it.
+It asks first, then reads the messages you typed in one project's past Claude Code chats, along with the question or offer you were answering. It looks for reactions, such as the option you passed over or the thing you sent back, and keeps the ones a stranger would have guessed wrong. Then it drafts a short card of rules, how you decide, and a list of real moments to compare new choices with. Nothing is saved until you say it sounds like you. It learns from whoever runs it: nobody else's taste comes with it.
 
 > **You:** Which parts of my taste file need my updated thoughts?
 >
@@ -101,7 +101,15 @@ It asks first, then reads the messages you typed in one project's past Claude Co
 
 **Your file is private.** It's saved in `~/.claude/taste/`, outside your project and Git. The script that gathers your messages uses no network and hides emails, phone numbers and most keys and passwords. Claude does read those messages, the same as anything you type to it.
 
-**Does it work?** Not proven yet. We tested it on 24 choices one person made later. With no file, guesses were right about half the time (49 to 53%). Files made by this skill scored about the same (50 to 54%), so any gain is too small to tell from luck. A file written separately, without this skill, did better (63 to 66%), so a good taste file can help, but this skill doesn't make one that good yet. That is one person and one project, and the skill has not been tested on another real person. The check-in had one trial run on made-up messages, and was corrected afterwards.
+**Does it work?** Better than before, but not proven. We rebuilt it in January 2027 and tested it on 36 choices one person made later. Each guesser had to say what the person would say, and two graders scored them without knowing which was which:
+
+| Guessing with | Score |
+|---|---|
+| No file | 41% |
+| A file from the old version | 41% |
+| A file from the new version | 47% |
+
+That gap is small enough to be luck. It's two files per version, one person and one project, and a few instructions were reworded after the test. An easier version of the test, with answers to choose from, was thrown out because guessers with no file got about 9 in 10 right. So treat the file as a helpful hint, and keep asking about anything that matters.
 
 ### level-up
 
