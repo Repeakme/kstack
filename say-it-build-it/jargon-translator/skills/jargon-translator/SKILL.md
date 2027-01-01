@@ -94,6 +94,74 @@ If the description could mean two or three different problems, list each with it
 | Health and ammo on screen | HUD |
 | Different map every time | Procedural generation |
 | Makes hits feel good | Game feel; juice |
+| I tapped beside the button and it still counted | Hit slop |
+| Decides which move plays and when it may change | Animation state machine |
+| One move melts into the next | Animation blending; crossfade |
+| Losers get a secret boost to catch up | Rubber-banding (difficulty) |
+| How fast I get better, and how far I can go | Skill curve; skill floor and ceiling |
+| Game stutters even though the frame rate looks fine | Uneven frame timing; frame pacing |
+
+## Seed glossary: game AI
+
+Pick the simplest one that does the job: FSM first, then behavior tree or utility AI. GOAP only when plans must surprise.
+
+| Plain words | Term |
+|---|---|
+| It's always in one mode: idle, chase, attack | Finite state machine (FSM) |
+| It works down a list of if-this-then-that choices | Behavior tree (BT) |
+| It scores every option and picks the best right now | Utility AI |
+| It makes its own plan to reach a goal | Goal-oriented action planning (GOAP) |
+| The map of where characters can walk | Navigation mesh (navmesh) |
+| Moves smoothly around others instead of bumping | Steering behaviors |
+| Looks for the best spot to stand, such as cover | Environment query system (EQS, Unreal's name); tactical position scoring |
+| Enemies go for whoever annoys them most | Threat table; aggro |
+| The game quietly gets harder or easier as I play | AI director; dynamic difficulty |
+
+## Seed glossary: game design
+
+| Plain words | Term |
+|---|---|
+| What you do over and over | Core loop |
+| A choice with no obvious best answer | Meaningful choice |
+| Two things that are better together | Synergy |
+| One strategy beats all the others | Dominant strategy |
+| Hard and easy moments taking turns | Pacing; interest curve |
+| Challenge that matches my skill | Flow; difficulty curve |
+| Where money comes in and goes out | Sources and sinks |
+| Winning by paying | Pay-to-win |
+| Nobody should die too fast or too slow | Time to kill |
+| I can follow what's happening in the fight | Combat readability |
+
+## Seed glossary: art and animation
+
+| Plain words | Term |
+|---|---|
+| Know who it is from the outline alone | Silhouette |
+| Round feels friendly, spiky feels dangerous | Shape language |
+| Light against dark guides the eye | Value structure |
+| The first thing I look at | Focal point |
+| Surfaces react to light like real metal or skin | Physically based rendering (PBR) |
+| Looks painted, not realistic | Stylized; hand-painted textures |
+| Shadows painted into the gaps | Baked ambient occlusion |
+| Glowing edge that lifts someone off the background | Rim light |
+| The place tells a story without words | Environmental storytelling |
+| Something huge I always steer by | Landmark; weenie (theme parks) |
+| Rough shapes first, details later | Blockout; greybox |
+| The wind-up before a move | Anticipation |
+| The settle after a move | Follow-through |
+| Hair and cloth arrive a moment later | Secondary motion; overlapping action |
+
+## Seed glossary: music and sound
+
+| Plain words | Term |
+|---|---|
+| Music changes with what happens | Adaptive music |
+| Instruments join as it gets tense | Vertical layering |
+| Music jumps to another part on the beat | Horizontal re-sequencing |
+| A short tune that means one person or place | Leitmotif |
+| Everything gets quieter for something important | Ducking |
+| A short sound that says I won | Stinger |
+| The background hum of a place | Ambience; room tone |
 
 ## Seed glossary: software
 
@@ -115,6 +183,16 @@ If the description could mean two or three different problems, list each with it
 | Only breaks sometimes | Intermittent bug; possible race condition |
 | Clean up code, same behavior | Refactoring |
 | Changing the database's shape | Schema migration |
+| Adding one more takes minutes, no new code | Data-driven design |
+| Doing it twice only counts once | Idempotency |
+| Two things happen at once and it breaks | Race condition |
+| The server decides, not the player's device | Server-authoritative |
+| Somebody copied an item | Duplication exploit (dupe) |
+| How much a phone can handle | Performance budget |
+| Loads only when needed | Lazy loading; streaming |
+| Change one part without breaking the others | Decoupled; loose coupling |
+| Same start always gives the same result | Deterministic; seeded randomness |
+| Reuse things instead of making new ones each time | Object pooling |
 
 ## Medical reports
 
